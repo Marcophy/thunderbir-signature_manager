@@ -1,0 +1,20 @@
+# Paquetes generados (se publican como Release, no en el código)
+dist/
+*.xpi
+*.zip
+
+# Dependencias y herramientas de desarrollo
+node_modules/
+web-ext-artifacts/
+
+# Configuración local de Claude Code
+.claude/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/

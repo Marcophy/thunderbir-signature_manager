@@ -1,0 +1,254 @@
+{
+  "extName": {
+    "message": "Signature Manager"
+  },
+  "extDescription": {
+    "message": "Gestiona varias firmas (texto plano o HTML), elígelas desde la ventana de redacción e insértalas automáticamente según el destinatario o el remitente."
+  },
+  "composeActionTitle": {
+    "message": "Elegir firma"
+  },
+  "composeActionLabel": {
+    "message": "Firma"
+  },
+  "popupManage": {
+    "message": "Gestionar firmas…"
+  },
+  "popupNotCompose": {
+    "message": "Abre este menú desde una ventana de redacción."
+  },
+  "popupEmpty": {
+    "message": "Aún no hay firmas. Créalas en «Gestionar firmas…»."
+  },
+  "popupError": {
+    "message": "No se pudo aplicar la firma:"
+  },
+  "popupNoSignature": {
+    "message": "Sin firma"
+  },
+  "sigUnnamed": {
+    "message": "Firma sin nombre"
+  },
+  "optTitle": {
+    "message": "Signature Manager — Opciones"
+  },
+  "tabSignatures": {
+    "message": "Firmas"
+  },
+  "tabRules": {
+    "message": "Reglas automáticas"
+  },
+  "tabSettings": {
+    "message": "Ajustes"
+  },
+  "tabBackup": {
+    "message": "Copia de seguridad"
+  },
+  "sigNew": {
+    "message": "+ Nueva firma"
+  },
+  "sigNewName": {
+    "message": "Nueva firma"
+  },
+  "copySuffix": {
+    "message": "copia"
+  },
+  "sigSelectHint": {
+    "message": "Selecciona una firma o crea una nueva."
+  },
+  "sigName": {
+    "message": "Nombre"
+  },
+  "sigFormat": {
+    "message": "Formato"
+  },
+  "formatHtml": {
+    "message": "HTML (texto enriquecido)"
+  },
+  "formatText": {
+    "message": "Texto plano"
+  },
+  "sigContent": {
+    "message": "Contenido"
+  },
+  "sigPreview": {
+    "message": "Vista previa"
+  },
+  "sigDuplicate": {
+    "message": "Duplicar"
+  },
+  "sigDelete": {
+    "message": "Eliminar"
+  },
+  "sigConfirmDelete": {
+    "message": "¿Eliminar esta firma? Las reglas que la usan también se eliminarán."
+  },
+  "sigConvertConfirm": {
+    "message": "¿Convertir el contenido actual al nuevo formato? (Al pasar de HTML a texto se pierde el formato.)"
+  },
+  "htmlHint": {
+    "message": "Escribe el HTML de la firma; la vista previa se actualiza al escribir. Los cambios se guardan automáticamente."
+  },
+  "textHint": {
+    "message": "Escribe la firma en texto plano. Los cambios se guardan automáticamente."
+  },
+  "imgTitle": {
+    "message": "Insertar imagen"
+  },
+  "imgAlt": {
+    "message": "Texto alternativo"
+  },
+  "imgWidth": {
+    "message": "Ancho en px (opcional)"
+  },
+  "imgUrl": {
+    "message": "Imagen por URL"
+  },
+  "imgInsertUrl": {
+    "message": "Insertar"
+  },
+  "imgFile": {
+    "message": "Subir archivo (se incrusta en base64)"
+  },
+  "imgInvalidUrl": {
+    "message": "Introduce una URL que empiece por http:// o https://"
+  },
+  "imgNotImage": {
+    "message": "El archivo seleccionado no es una imagen."
+  },
+  "imgTooBig": {
+    "message": "La imagen ocupa más de 100 KB y aumentará el tamaño de cada correo. ¿Insertarla igualmente?"
+  },
+  "rulesHelp": {
+    "message": "Cada regla asocia una firma a uno o varios patrones de dirección. Según el ajuste «Elegir la firma automática según», se comparan con el primer destinatario del campo Para, con el remitente o con ambos (el resto de destinatarios, CC y CCO no se tienen en cuenta). Ejemplos: usuario@ugr.es (dirección exacta), @ugr.es (dominio), @*.ugr.es (dominio y subdominios), * (cualquier dirección). Si coinciden varias reglas, gana la más específica; a igualdad, la que está más arriba. La firma se actualiza en cuanto cambian los destinatarios o el remitente, y otra vez antes de enviar."
+  },
+  "rulesNoSignatures": {
+    "message": "Crea al menos una firma antes de definir reglas."
+  },
+  "rulesEmpty": {
+    "message": "No hay reglas todavía."
+  },
+  "ruleNew": {
+    "message": "+ Nueva regla"
+  },
+  "ruleSignature": {
+    "message": "Firma"
+  },
+  "ruleEnabled": {
+    "message": "Activa"
+  },
+  "ruleUp": {
+    "message": "Subir"
+  },
+  "ruleDown": {
+    "message": "Bajar"
+  },
+  "ruleDelete": {
+    "message": "Eliminar regla"
+  },
+  "ruleConfirmDelete": {
+    "message": "¿Eliminar esta regla?"
+  },
+  "rulePatterns": {
+    "message": "Direcciones / patrones"
+  },
+  "rulePatternPlaceholder": {
+    "message": "@ugr.es, usuario@dominio.com…"
+  },
+  "rulePatternRemove": {
+    "message": "Quitar"
+  },
+  "ruleAddPattern": {
+    "message": "Añadir"
+  },
+  "testTitle": {
+    "message": "Probar una dirección"
+  },
+  "testPlaceholder": {
+    "message": "nombre@ugr.es"
+  },
+  "testResultNone": {
+    "message": "Ninguna firma coincide."
+  },
+  "testResultPrefix": {
+    "message": "Firma:"
+  },
+  "testByDefault": {
+    "message": "firma por defecto"
+  },
+  "testByPattern": {
+    "message": "coincide con"
+  },
+  "setAutoInsert": {
+    "message": "Insertar la firma automáticamente al redactar"
+  },
+  "setDefault": {
+    "message": "Firma por defecto (si ninguna regla coincide)"
+  },
+  "setDefaultNone": {
+    "message": "(ninguna)"
+  },
+  "setReplyForward": {
+    "message": "En respuestas y reenvíos"
+  },
+  "setReplyInsert": {
+    "message": "Insertar firma"
+  },
+  "setReplySkip": {
+    "message": "No insertar"
+  },
+  "setPosition": {
+    "message": "Posición de la firma"
+  },
+  "setPosAbove": {
+    "message": "Encima del texto citado"
+  },
+  "setPosBottom": {
+    "message": "Al final del mensaje"
+  },
+  "setSeparator": {
+    "message": "Añadir el separador «-- » antes de la firma"
+  },
+  "setRemoveNative": {
+    "message": "Quitar la firma propia de Thunderbird al insertar una de esta extensión (evita duplicados)"
+  },
+  "nativeWarning": {
+    "message": "Consejo: si usas esta extensión, puedes dejar vacía la firma de cada identidad en Configuración de cuentas de Thunderbird."
+  },
+  "backupHelp": {
+    "message": "Exporta tus firmas, reglas y ajustes a un archivo JSON, o restáuralos desde uno."
+  },
+  "backupExport": {
+    "message": "Exportar a JSON"
+  },
+  "backupImport": {
+    "message": "Importar desde JSON…"
+  },
+  "backupImportConfirm": {
+    "message": "Esto reemplazará todas tus firmas, reglas y ajustes. ¿Continuar?"
+  },
+  "backupImported": {
+    "message": "Datos importados"
+  },
+  "backupInvalid": {
+    "message": "El archivo no es una copia de seguridad válida."
+  },
+  "saved": {
+    "message": "Guardado"
+  },
+  "deleted": {
+    "message": "Eliminado"
+  },
+  "setMatchOn": {
+    "message": "Elegir la firma automática según"
+  },
+  "setMatchBoth": {
+    "message": "Primer destinatario (Para) y, si no coincide, el remitente"
+  },
+  "setMatchRecipients": {
+    "message": "Solo el primer destinatario (Para)"
+  },
+  "setMatchSender": {
+    "message": "Solo el remitente (De)"
+  }
+}

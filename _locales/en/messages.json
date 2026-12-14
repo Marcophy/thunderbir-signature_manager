@@ -1,0 +1,254 @@
+{
+  "extName": {
+    "message": "Signature Manager"
+  },
+  "extDescription": {
+    "message": "Manage multiple signatures (plain text or HTML), pick them from the compose window and insert them automatically based on the recipient or sender."
+  },
+  "composeActionTitle": {
+    "message": "Choose signature"
+  },
+  "composeActionLabel": {
+    "message": "Signature"
+  },
+  "popupManage": {
+    "message": "Manage signatures…"
+  },
+  "popupNotCompose": {
+    "message": "Open this menu from a compose window."
+  },
+  "popupEmpty": {
+    "message": "No signatures yet. Create them in “Manage signatures…”."
+  },
+  "popupError": {
+    "message": "Could not apply the signature:"
+  },
+  "popupNoSignature": {
+    "message": "No signature"
+  },
+  "sigUnnamed": {
+    "message": "Unnamed signature"
+  },
+  "optTitle": {
+    "message": "Signature Manager — Options"
+  },
+  "tabSignatures": {
+    "message": "Signatures"
+  },
+  "tabRules": {
+    "message": "Automatic rules"
+  },
+  "tabSettings": {
+    "message": "Settings"
+  },
+  "tabBackup": {
+    "message": "Backup"
+  },
+  "sigNew": {
+    "message": "+ New signature"
+  },
+  "sigNewName": {
+    "message": "New signature"
+  },
+  "copySuffix": {
+    "message": "copy"
+  },
+  "sigSelectHint": {
+    "message": "Select a signature or create a new one."
+  },
+  "sigName": {
+    "message": "Name"
+  },
+  "sigFormat": {
+    "message": "Format"
+  },
+  "formatHtml": {
+    "message": "HTML (rich text)"
+  },
+  "formatText": {
+    "message": "Plain text"
+  },
+  "sigContent": {
+    "message": "Content"
+  },
+  "sigPreview": {
+    "message": "Preview"
+  },
+  "sigDuplicate": {
+    "message": "Duplicate"
+  },
+  "sigDelete": {
+    "message": "Delete"
+  },
+  "sigConfirmDelete": {
+    "message": "Delete this signature? Rules using it will be deleted too."
+  },
+  "sigConvertConfirm": {
+    "message": "Convert the current content to the new format? (Converting HTML to text loses formatting.)"
+  },
+  "htmlHint": {
+    "message": "Write the signature HTML; the preview updates as you type. Changes are saved automatically."
+  },
+  "textHint": {
+    "message": "Write the signature as plain text. Changes are saved automatically."
+  },
+  "imgTitle": {
+    "message": "Insert image"
+  },
+  "imgAlt": {
+    "message": "Alt text"
+  },
+  "imgWidth": {
+    "message": "Width in px (optional)"
+  },
+  "imgUrl": {
+    "message": "Image by URL"
+  },
+  "imgInsertUrl": {
+    "message": "Insert"
+  },
+  "imgFile": {
+    "message": "Upload file (embedded as base64)"
+  },
+  "imgInvalidUrl": {
+    "message": "Enter a URL starting with http:// or https://"
+  },
+  "imgNotImage": {
+    "message": "The selected file is not an image."
+  },
+  "imgTooBig": {
+    "message": "The image is larger than 100 KB and will increase the size of every email. Insert anyway?"
+  },
+  "rulesHelp": {
+    "message": "Each rule links a signature to one or more address patterns. Depending on the “Choose the automatic signature based on” setting, they are compared with the first recipient in the To field, with the sender or with both (other recipients, Cc and Bcc are ignored). Examples: user@example.org (exact address), @example.org (domain), @*.example.org (domain and subdomains), * (any address). When several rules match, the most specific wins; on a tie, the one higher up. The signature is updated as soon as the recipients or the sender change, and again before sending."
+  },
+  "rulesNoSignatures": {
+    "message": "Create at least one signature before defining rules."
+  },
+  "rulesEmpty": {
+    "message": "No rules yet."
+  },
+  "ruleNew": {
+    "message": "+ New rule"
+  },
+  "ruleSignature": {
+    "message": "Signature"
+  },
+  "ruleEnabled": {
+    "message": "Enabled"
+  },
+  "ruleUp": {
+    "message": "Move up"
+  },
+  "ruleDown": {
+    "message": "Move down"
+  },
+  "ruleDelete": {
+    "message": "Delete rule"
+  },
+  "ruleConfirmDelete": {
+    "message": "Delete this rule?"
+  },
+  "rulePatterns": {
+    "message": "Addresses / patterns"
+  },
+  "rulePatternPlaceholder": {
+    "message": "@example.org, user@domain.com…"
+  },
+  "rulePatternRemove": {
+    "message": "Remove"
+  },
+  "ruleAddPattern": {
+    "message": "Add"
+  },
+  "testTitle": {
+    "message": "Test an address"
+  },
+  "testPlaceholder": {
+    "message": "name@example.org"
+  },
+  "testResultNone": {
+    "message": "No signature matches."
+  },
+  "testResultPrefix": {
+    "message": "Signature:"
+  },
+  "testByDefault": {
+    "message": "default signature"
+  },
+  "testByPattern": {
+    "message": "matches"
+  },
+  "setAutoInsert": {
+    "message": "Insert the signature automatically when composing"
+  },
+  "setDefault": {
+    "message": "Default signature (when no rule matches)"
+  },
+  "setDefaultNone": {
+    "message": "(none)"
+  },
+  "setReplyForward": {
+    "message": "In replies and forwards"
+  },
+  "setReplyInsert": {
+    "message": "Insert signature"
+  },
+  "setReplySkip": {
+    "message": "Do not insert"
+  },
+  "setPosition": {
+    "message": "Signature position"
+  },
+  "setPosAbove": {
+    "message": "Above the quoted text"
+  },
+  "setPosBottom": {
+    "message": "At the end of the message"
+  },
+  "setSeparator": {
+    "message": "Add the “-- ” separator before the signature"
+  },
+  "setRemoveNative": {
+    "message": "Remove Thunderbird's own signature when inserting one from this extension (avoids duplicates)"
+  },
+  "nativeWarning": {
+    "message": "Tip: when using this extension you can leave each identity's signature empty in Thunderbird's Account Settings."
+  },
+  "backupHelp": {
+    "message": "Export your signatures, rules and settings to a JSON file, or restore them from one."
+  },
+  "backupExport": {
+    "message": "Export to JSON"
+  },
+  "backupImport": {
+    "message": "Import from JSON…"
+  },
+  "backupImportConfirm": {
+    "message": "This will replace all your signatures, rules and settings. Continue?"
+  },
+  "backupImported": {
+    "message": "Data imported"
+  },
+  "backupInvalid": {
+    "message": "The file is not a valid backup."
+  },
+  "saved": {
+    "message": "Saved"
+  },
+  "deleted": {
+    "message": "Deleted"
+  },
+  "setMatchOn": {
+    "message": "Choose the automatic signature based on"
+  },
+  "setMatchBoth": {
+    "message": "First recipient (To) and, if it does not match, the sender"
+  },
+  "setMatchRecipients": {
+    "message": "First recipient (To) only"
+  },
+  "setMatchSender": {
+    "message": "Sender only (From)"
+  }
+}

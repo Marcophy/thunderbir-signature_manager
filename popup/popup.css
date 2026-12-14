@@ -1,0 +1,49 @@
+/* Copyright (c) 2026 Marco A. Villena
+ *
+ * This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at https://mozilla.org/MPL/2.0/. */
+
+:root {
+  color-scheme: light dark;
+  --accent: #2a6fdb;
+  --hover: rgba(127, 127, 127, 0.15);
+  --muted: rgba(127, 127, 127, 0.9);
+}
+body {
+  margin: 0;
+  padding: 6px;
+  min-width: 240px;
+  max-width: 360px;
+  font: menu;
+  font-size: 13px;
+}
+ul { list-style: none; margin: 0; padding: 0; }
+.item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 8px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.item:hover, .item:focus-visible { background: var(--hover); outline: none; }
+.check { width: 1em; color: var(--accent); font-weight: bold; }
+.name { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.badge {
+  font-size: 10px;
+  padding: 1px 5px;
+  border-radius: 8px;
+  border: 1px solid var(--muted);
+  color: var(--muted);
+}
+.item.none .name { font-style: italic; }
+.link { color: var(--accent); }
+hr { border: 0; border-top: 1px solid var(--hover); margin: 4px 0; }
+#message { margin: 6px 8px; color: var(--muted); }
